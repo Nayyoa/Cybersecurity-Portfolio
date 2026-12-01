@@ -88,6 +88,41 @@ My certification journey focuses on strengthening my expertise in security opera
 
 ---
 
+### Connect and Protect: Networks and Network Security
+
+**Issuer:** Google / Coursera  
+**Completion Date:** December 1, 2026  
+**Grade Achieved:** 100%  
+**Status:** Completed
+
+**Program:** Google Cybersecurity Professional Certificate — Course 3
+
+#### Knowledge & Skills
+
+- Network architecture and communication protocols
+- TCP/IP and OSI models
+- DNS, ICMP, TCP, UDP, and HTTPS
+- Network traffic analysis and packet inspection using tcpdump
+- Firewalls, VPNs, and proxy servers
+- Network segmentation and security zones
+- Network attacks (DoS, DDoS, SYN flood, IP spoofing, and on-path attacks)
+- Operating system and network hardening
+- Cloud network security
+- Intrusion Detection and Prevention Systems (IDS/IPS)
+- Security risk assessment and mitigation
+- Incident response using the NIST Cybersecurity Framework (CSF)
+
+**Credential Verification:**  
+[View Google Certificate](https://coursera.org/share/a83b4d13a78cb5f184f2454950f8a66c)
+
+**Related Portfolio Work:**
+
+- [DNS and ICMP Network Traffic Analysis](../01-Google-Cybersecurity-Certificate/03-Connect-and-Protect-Networks-and-Network-Security/DNS-and-ICMP-Traffic-Analysis/README.md)
+- [Network Hardening Risk Assessment](../01-Google-Cybersecurity-Certificate/03-Connect-and-Protect-Networks-and-Network-Security/Network-Hardening-Risk-Assessment/README.md)
+- [DoS Incident Analysis Using the NIST CSF](../01-Google-Cybersecurity-Certificate/03-Connect-and-Protect-Networks-and-Network-Security/DoS-Incident-Analysis-NIST-CSF/README.md)
+
+---
+
 ## Certifications in Progress
 
 ### Google Cybersecurity Professional Certificate
