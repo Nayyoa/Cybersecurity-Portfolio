@@ -129,7 +129,7 @@ My certification journey focuses on strengthening my expertise in security opera
 
 **Issuer:** Google / Coursera  
 **Status:** In Progress  
-**Progress:** 2/9 courses completed (22.22%)
+**Progress:** 3/9 courses completed (33.33%)
 
 This professional certificate program covers foundational and practical cybersecurity concepts, including:
 
