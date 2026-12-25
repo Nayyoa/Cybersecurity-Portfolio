@@ -151,6 +151,7 @@ My certification journey focuses on strengthening my expertise in security opera
 
 **Credential Verification:**  
 [View Google Certificate](https://coursera.org/share/305295656dcb3926b5cff036e0f0d393)
+
 ---
 
 ## Certifications in Progress
