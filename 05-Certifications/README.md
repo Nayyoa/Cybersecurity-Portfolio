@@ -123,13 +123,44 @@ My certification journey focuses on strengthening my expertise in security opera
 
 ---
 
+### Tools of the Trade: Linux and SQL
+
+**Issuer:** Google / Coursera  
+**Completion Date:** December 25, 2026  
+**Grade Achieved:** 97.22%  
+**Status:** Completed
+
+**Program:** Google Cybersecurity Professional Certificate Course 4
+
+#### Knowledge & Skills
+
+- Linux architecture and operating system fundamentals
+- Linux distributions and package management (APT)
+- Bash shell and command-line interface (CLI)
+- Linux file system navigation and file management
+- File and directory permissions
+- User authentication and authorization
+- User and group management
+- Log analysis and text filtering using grep
+- Relational databases and SQL fundamentals
+- SQL queries and data filtering
+- Logical operators (AND, OR, NOT)
+- Pattern matching using LIKE and wildcards
+- SQL joins (INNER, LEFT, RIGHT, and FULL OUTER JOIN)
+- Security investigations using Linux and SQL
+
+**Credential Verification:**  
+[View Google Certificate](https://coursera.org/verify/681MWYPUM132)
+
+---
+
 ## Certifications in Progress
 
 ### Google Cybersecurity Professional Certificate
 
 **Issuer:** Google / Coursera  
 **Status:** In Progress  
-**Progress:** 3/9 courses completed (33.33%)
+**Progress:** 4/9 courses completed (44.44%)
 
 This professional certificate program covers foundational and practical cybersecurity concepts, including:
 
