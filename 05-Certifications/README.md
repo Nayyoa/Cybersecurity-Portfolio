@@ -154,13 +154,48 @@ My certification journey focuses on strengthening my expertise in security opera
 
 ---
 
+### Assets, Threats, and Vulnerabilities
+
+**Issuer:** Google / Coursera  
+**Completion Date:** January 2, 2027  
+**Grade Achieved:** 94.37%  
+**Status:** Completed
+
+**Program:** Google Cybersecurity Professional Certificate Course 5
+
+#### Knowledge & Skills
+
+- Asset classification and security asset management
+- Data protection and data lifecycle management
+- Security controls (technical, operational, and managerial)
+- Encryption, hashing, and Public Key Infrastructure (PKI)
+- Authentication, Authorization, and Accounting (AAA)
+- Multi-Factor Authentication (MFA), Single Sign-On (SSO), and OAuth
+- Defense in Depth security strategy
+- Vulnerability management and risk assessment
+- Vulnerability scanning and remediation
+- Common Vulnerabilities and Exposures (CVE)
+- Common Vulnerability Scoring System (CVSS)
+- Attack surface and attack vector analysis
+- Attacker mindset and threat identification
+- Social engineering and phishing attacks
+- Malware and web application security
+- SQL injection (SQLi) and Cross-Site Scripting (XSS)
+- Secure coding practices and input validation
+- Threat modeling using the PASTA framework
+
+**Credential Verification:**  
+[View Google Certificate](https://coursera.org/share/da987b8b6464ea24c02d51e97ff1d0c0)
+
+---
+
 ## Certifications in Progress
 
 ### Google Cybersecurity Professional Certificate
 
 **Issuer:** Google / Coursera  
 **Status:** In Progress  
-**Progress:** 4/9 courses completed (44.44%)
+**Progress:** 5/9 courses completed (55.55%)
 
 This professional certificate program covers foundational and practical cybersecurity concepts, including:
 
